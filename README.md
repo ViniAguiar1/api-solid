@@ -2,6 +2,88 @@
 
 Gympass style app.
 
+## 🚀 Como executar
+
+### Pré-requisitos
+
+- Docker e Docker Compose instalados
+- Node.js 18+ 
+
+### Configuração do Banco de Dados
+
+1. Crie um arquivo `.env` na raiz do projeto baseado no `.env.example`:
+
+```bash
+cp .env.example .env
+```
+
+2. Inicie o PostgreSQL usando Docker Compose:
+
+```bash
+docker-compose up -d
+```
+
+3. Gere o cliente Prisma:
+
+```bash
+npm run db:generate
+```
+
+4. Execute as migrações do banco de dados:
+
+```bash
+npm run db:migrate
+```
+
+5. Para parar o banco de dados:
+
+```bash
+docker-compose down
+```
+
+6. Para remover os volumes (apaga os dados):
+
+```bash
+docker-compose down -v
+```
+
+### Executando a aplicação
+
+```bash
+# Instalar dependências
+npm install
+
+# Executar em modo desenvolvimento
+npm run dev
+
+# Build
+npm run build
+
+# Executar em produção
+npm start
+```
+
+### Comandos do Prisma
+
+```bash
+# Gerar o cliente Prisma (após mudanças no schema)
+npm run db:generate
+
+# Criar e executar uma nova migração
+npm run db:migrate
+
+# Sincronizar schema com o banco (sem criar migração)
+npm run db:push
+
+# Abrir Prisma Studio (interface visual para o banco)
+npm run db:studio
+
+# Executar seed (se configurado)
+npm run db:seed
+```
+
+**Nota:** Sempre execute `npm run db:generate` após modificar o `prisma/schema.prisma` para regenerar o cliente Prisma.
+
 ## RFs (Requisitos funcionais)
 
 - [ ] Deve ser possível se cadastrar;

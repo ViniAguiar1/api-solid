@@ -7,7 +7,7 @@ const prisma = new PrismaClient()
 
 prisma.user.create({
   data: {
-    name: 'Vincius',
-    email: 'vinicius.aguiar1@icloud.com',
+    name: 'Vinicius Aguiar',
+    email: 'vinicius@movepro.com',
   },
 })
