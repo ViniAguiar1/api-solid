@@ -12,9 +12,7 @@ dist
 
 # Logs
 *.log
-npm-debug.log*
-
-# OS
+npm-debug.log*# OS
 .DS_Store
 Thumbs.db
 

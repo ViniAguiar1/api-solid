@@ -10,6 +10,7 @@ const envSchema = z.object({
   DATABASE_USER: z.string().default('postgres'),
   DATABASE_PASSWORD: z.string().default('postgres'),
   DATABASE_NAME: z.string().default('api-solid'),
+  PRISMA_ACCELERATE_URL: z.string().optional(),
 })
 
 const _env = envSchema.safeParse(process.env)

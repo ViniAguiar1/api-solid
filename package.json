@@ -4,7 +4,7 @@
   "description": "Gympass style app.",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
+    "start:dev": "tsx watch src/server.ts",
     "build": "tsup src --out-dir build",
     "start": "node build/server.js",
     "db:generate": "prisma generate",
@@ -27,10 +27,10 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@prisma/client": "7.1.0",
+    "@prisma/client": "5.22.0",
     "dotenv": "17.2.3",
     "fastify": "^5.6.2",
-    "prisma": "7.1.0",
+    "prisma": "5.22.0",
     "zod": "4.1.13"
   }
 }
