@@ -8,9 +8,7 @@ dist
 # Environment
 .env
 .env.local
-.env.*.local
-
-# Logs
+.env.*.local# Logs
 *.log
 npm-debug.log*# OS
 .DS_Store
